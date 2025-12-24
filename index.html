@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dataforge — Software Solutions Powered by Artificial Intelligence.">
+    <link rel="icon" href="images/logo.png">
+    <title>Dataforge | Software Solutions & Artificial Intelligence</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="#" class="logo-container">
+                <img src="images/logo_cut.png" srcset="images/logo_cut.png 1x, images/logo.png 2x" alt="Dataforge Logo" class="nav-logo" height="56">
+                <img src="images/logo_text.png" alt="Dataforge" class="nav-logo-text" height="28">
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#servicios" data-i18n="nav-services">Services</a></li>
+                    <li><a href="#nosotros" data-i18n="nav-about">About</a></li>
+                    <li><a href="#contact" data-i18n="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-controls">
+                <div class="header-cta">
+                    <a href="#contact" class="btn btn-primary btn-sm" data-i18n="header-cta">Tell us about your project</a>
+                </div>
+                <div class="lang-switch">
+                    <button id="lang-toggle" aria-pressed="false" aria-label="Switch language">EN</button>
+                </div>
+            </div>
+        
+        </div>
+    </header>
+
+    <main>
+
+    <!-- Modal: AI -->
+    <div class="modal" id="modal-ai" role="dialog" aria-modal="true" aria-labelledby="modal-ai-title">
+        <div class="modal-backdrop" aria-hidden="true"></div>
+        <div class="modal-panel" tabindex="-1">
+            <button class="modal-close" aria-label="Close">✕</button>
+            <div class="modal-header">
+                <img src="images/AI.png" alt="AI Icon" class="modal-icon">
+                <h2 id="modal-ai-title" data-i18n="modal-ai-title">Artificial Intelligence</h2>
+            </div>
+            <div class="modal-body">
+                <p class="modal-intro" data-i18n="modal-ai-intro">We turn complex data into simple decisions. Our AI suite is designed to automate routine tasks and empower strategic outcomes.</p>
+                <div class="modal-list" data-i18n-html="modal-ai-list">
+                    <ul>
+                        <li><strong>Machine Learning:</strong> Algorithms that learn from historical data to predict trends.</li>
+                        <li><strong>Natural Language Processing (NLP):</strong> Chatbots and virtual assistants that understand your customers.</li>
+                        <li><strong>Computer Vision:</strong> Automated image and video analysis for quality control and safety.</li>
+                        <li><strong>Robotic Process Automation (RPA):</strong> Software robots handling repetitive tasks 24/7.</li>
+                    </ul>
+                </div>
+                <div class="modal-cta">
+                    <a href="#contact" class="btn btn-primary btn-sm" data-i18n="modal-ai-cta" onclick="closeModal('modal-ai')">Request an AI solution quote</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Gen AI & Agents -->
+    <div class="modal" id="modal-genai" role="dialog" aria-modal="true" aria-labelledby="modal-genai-title">
+        <div class="modal-backdrop" aria-hidden="true"></div>
+        <div class="modal-panel" tabindex="-1">
+            <button class="modal-close" aria-label="Close">✕</button>
+            <div class="modal-header">
+                <img src="images/AI.png" alt="Icono Gen AI" class="modal-icon">
+                <h2 id="modal-genai-title" data-i18n="modal-genai-title">Gen AI & Agents</h2>
+            </div>
+            <div class="modal-body">
+                <p class="modal-intro" data-i18n="modal-genai-intro">We design and operationalize generative AI systems and autonomous agents that automate tasks, augment teams, and drive measurable business outcomes.</p>
+                <div class="modal-list" data-i18n-html="modal-genai-list">
+                    <ul>
+                        <li><strong>Custom LLM Solutions:</strong> Fine-tuning, RAG, embeddings and prompt engineering for reliable outputs.</li>
+                        <li><strong>Autonomous Agents:</strong> Orchestrated multi-step agents and tool integration (APIs, DBs, third-party services).</li>
+                        <li><strong>LLMOps & Monitoring:</strong> Model versioning, performance monitoring, cost control and observability.</li>
+                        <li><strong>Safety & Alignment:</strong> Guardrails, content filtering, human-in-the-loop controls and audit logs.</li>
+                        <li><strong>Integration & UX:</strong> Conversational interfaces and workflow embedding for useful experiences.</li>
+                    </ul>
+                </div>
+                <div class="modal-cta"><a href="#contact" class="btn btn-primary btn-sm" data-i18n="modal-genai-cta" onclick="closeModal('modal-genai')">Request an assessment</a></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/main.js"></script>
+        <section class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content text-center">
+                    <h1 class="hero-title" data-i18n="hero-title">
+                        Soluciones de Software <br>
+                        <span class="text-gradient">Potenciadas por IA</span>
+                    </h1>
+                    <p class="hero-subtitle" data-i18n="hero-subtitle">
+                        We design and build custom software and products that take your business to the next level. We forge intelligence, scale futures.
+                    </p>
+                <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary btn-lg btn-glow" data-i18n="hero-btn-primary">Tell us about your project</a>
+                        <a href="#servicios" class="btn btn-outline btn-lg" data-i18n="hero-btn-secondary">Nuestros Servicios</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Removed page-level detail sections for AI and Datos — details are available via modal popups -->
+
+        <section class="services-section" id="servicios">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title" data-i18n="section-title">Our Services</h2>
+                    <p class="section-desc" data-i18n="section-desc">Integration of artificial intelligence and custom development to optimize processes.</p>
+                </div>
+
+                <div class="bento-grid">
+                    <div id="card-ai" class="bento-card card-wide-ai clickable-card" role="button" tabindex="0" onclick="openModal('modal-ai')" onkeypress="if(event.key==='Enter'){openModal('modal-ai')}" aria-label="Abrir detalles de Inteligencia Artificial" data-label-es="Inteligencia Artificial Aplicada" data-label-en="Applied AI">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="card-icon-wrapper">
+                                <picture>
+                                    <source type="image/webp" srcset="images/AI.webp">
+                                    <img src="images/AI.png" srcset="images/AI.png 1x" alt="Icono de IA" class="card-icon" width="60" height="60" loading="lazy">
+                                </picture>
+                            </div>
+                            <h3 data-i18n="card-ai-title">Inteligencia Artificial Aplicada</h3>
+                            <p data-i18n="card-ai-desc">Intelligent automation and predictive models that optimize decisions and multiply operational efficiency.</p>
+                            <span class="card-link-text" data-i18n="card-link">Ver detalles &rarr;</span>
+                        </div>
+                    </div>
+
+                    <div id="card-dev" class="bento-card card-tall-dev clickable-card" role="button" tabindex="0" onclick="openModal('modal-dev')" onkeypress="if(event.key==='Enter'){openModal('modal-dev')}" aria-label="Abrir detalles de Desarrollo de Software" data-label-es="Desarrollo de Software" data-label-en="Software Development">
+                        <div class="card-glow"></div>
+                        <div class="card-content card-vertical-flex">
+                            <div class="card-icon-wrapper icon-cyan">
+                                <picture>
+                                    <source type="image/webp" srcset="images/dev_section.webp">
+                                    <img src="images/dev_section.png" srcset="images/dev_section.png 1x" alt="Icono Dev" class="card-icon" width="60" height="60" loading="lazy">
+                                </picture>
+                            </div>
+                            <h3 data-i18n="card-dev-title">Desarrollo de Software</h3>
+                            <p data-i18n="card-dev-desc">We design and build custom Web & Mobile solutions aligned to market demands using modern cloud technologies.</p>
+                            <span class="card-link-text">Ver detalles &rarr;</span>
+                        </div>
+                    </div>
+
+                    <div id="card-cloud" class="bento-card card-cloud clickable-card" role="button" tabindex="0" data-open-modal="modal-cloud" aria-label="Abrir detalles de Escalabilidad Cloud" data-label-es="Escalabilidad Cloud" data-label-en="Cloud Scalability">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="card-icon-wrapper icon-purple">
+                                <picture>
+                                    <source type="image/webp" srcset="images/cloud-section.webp">
+                                    <img src="images/cloud-section.png" srcset="images/cloud-section.png 1x" alt="Icono Cloud" class="card-icon" width="60" height="60" loading="lazy">
+                                </picture>
+                            </div>
+                            <h3 data-i18n="card-cloud-title">Escalabilidad Cloud</h3>
+                            <p data-i18n="card-cloud-desc">Solutions designed to grow with you, integrating new technologies and scaling resources with agility.</p>
+                            <span class="card-link-text">Ver detalles &rarr;</span>
+                        </div>
+                    </div>
+
+                    <div id="card-genai" class="bento-card card-data clickable-card" role="button" tabindex="0" data-open-modal="modal-genai" aria-label="Abrir detalles de Gen AI y Agentes" data-label-es="Gen AI y Agentes" data-label-en="Gen AI & Agents">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="card-icon-wrapper icon-indigo">
+                                <picture>
+                                    <source type="image/webp" srcset="images/data-section.webp">
+                                    <img src="images/data-section.png" srcset="images/data-section.png 1x" alt="Icono Gen AI" class="card-icon" width="60" height="60" loading="lazy" role="img" aria-label="Icono: Gen AI">
+                                </picture>
+                            </div>
+                            <h3 data-i18n="card-genai-title">Gen AI y Agentes</h3>
+                            <p data-i18n="card-genai-desc">Design and deploy generative AI systems and autonomous agents that automate workflows and surface insights.</p>
+                            <span class="card-link-text">Ver detalles &rarr;</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-us-section" id="about">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title" data-i18n="about-title">Sobre Nosotros</h2>
+                    <p class="section-desc" data-i18n="about-desc">Más que proveedores, somos tu socio tecnológico estratégico.</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🚀</div>
+                        <h4 data-i18n="feature-exp-title">Experiencia Tecnológica</h4>
+                        <p data-i18n="feature-exp-desc">Profundo conocimiento en soluciones de IA, Cloud, Mobile y Web para crear productos de alto rendimiento.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🤝</div>
+                        <h4 data-i18n="feature-customer-title">Centrados en el Cliente</h4>
+                        <p data-i18n="feature-customer-desc">Priorizamos tu visión. Trabajamos en estrecha colaboración desde la consulta inicial hasta el despliegue.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📈</div>
+                        <h4 data-i18n="feature-scale-title">Escalabilidad Total</h4>
+                        <p data-i18n="feature-scale-desc">Nuestras soluciones crecen contigo. Mantenemos la agilidad en un mercado dinámico.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h4 data-i18n="feature-data-title">Datos</h4>
+                        <p data-i18n="feature-data-desc">Estrategia y operaciones de datos: calidad, catalogación y cumplimiento para impulsar analítica y modelos en producción.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💡</div>
+                        <h4 data-i18n="feature-innovation-title">Innovación Constante</h4>
+                        <p data-i18n="feature-innovation-desc">A la vanguardia en IA, IoT y Cloud Computing para aportar valor real a tu negocio.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🛠️</div>
+                        <h4 data-i18n="feature-support-title">Soporte Completo</h4>
+                        <p data-i18n="feature-support-desc">Acompañamiento desde la estrategia y diseño hasta el mantenimiento y sostenibilidad.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section" id="contact">
+                <div class="container text-center">
+                <h2 class="cta-title" data-i18n="cta-title">Construyamos el futuro de tu negocio juntos</h2>
+                <p class="cta-desc" data-i18n="cta-desc">¿Listo para llevar tu empresa al siguiente nivel con Inteligencia Artificial?</p>
+                <form class="contact-form-integrated" action="#" method="POST">
+                    <div class="form-grid">
+                        <input type="text" placeholder="Nombre" data-i18n-placeholder="contact-name-placeholder" required>
+                        <input type="email" placeholder="Correo Electrónico" data-i18n-placeholder="contact-email-placeholder" required>
+                    </div>
+                    <textarea placeholder="Cuéntanos brevemente sobre tu proyecto..." data-i18n-placeholder="contact-message-placeholder" rows="4" required></textarea>
+                    <button type="submit" class="btn btn-primary btn-lg btn-glow" data-i18n="contact-submit">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-brand-col">
+                <div class="logo-row">
+                    <img src="images/logo_cut.png" srcset="images/logo_cut.png 1x, images/logo.png 2x" alt="Dataforge Logo" class="footer-logo" height="40">
+                    <img src="images/logo_text.png" alt="Dataforge" class="footer-logo-text" height="24" loading="lazy">
+                </div>
+                <p class="footer-tagline" data-i18n="footer-tagline">Soluciones de Software Potenciadas por Inteligencia Artificial.</p>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 data-i18n="footer-company">EMPRESA</h4>
+                <ul>
+                    <li><a href="#nosotros" data-i18n="footer-about">Nosotros</a></li>
+                    <li><a href="#servicios" data-i18n="footer-services-link">Servicios</a></li>
+                    <li><a href="#contact" data-i18n="footer-contact">Contact us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 data-i18n="footer-services">SERVICIOS</h4>
+                <ul>
+                    <li><a href="#card-ai" data-i18n="footer-ai">Artificial Intelligence</a></li>
+                    <li><a href="#card-genai" data-i18n="footer-genai">Gen AI & Agents</a></li>
+                    <li><a href="#card-dev" data-i18n="footer-dev">Web & Mobile Development</a></li>
+                    <li><a href="#card-cloud" data-i18n="footer-cloud">Cloud Scalability</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter-col">
+                <h4 data-i18n="newsletter-title">Innovation in your inbox</h4>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" data-i18n-placeholder="newsletter-placeholder">
+                    <button type="submit" class="btn btn-primary btn-sm btn-glow" data-i18n="newsletter-cta">SUBSCRIBE</button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p data-i18n="copyright">© 2025 Dataforge. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AI modal: (consolidated above) removed duplicate overlay version -->
+
+    <!-- Dev modal: unified modal structure -->
+    <div class="modal" id="modal-dev" role="dialog" aria-modal="true" aria-labelledby="modal-dev-title">
+        <div class="modal-backdrop" aria-hidden="true"></div>
+        <div class="modal-panel" tabindex="-1">
+            <button class="modal-close" aria-label="Close">✕</button>
+            <div class="modal-header">
+                <img src="images/dev_section.png" alt="Dev Icon" class="modal-icon">
+                <h2 id="modal-dev-title" data-i18n="modal-dev-title">Software Development</h2>
+            </div>
+            <div class="modal-body">
+                <p class="modal-intro" data-i18n="modal-dev-intro">Clean code, solid architecture, and user-centered design. We build software that drives your business.</p>
+                <div class="modal-list" data-i18n-html="modal-dev-list">
+                    <ul>
+                        <li><strong>Full-Stack Web Development:</strong> Fast, secure progressive web apps (PWAs).</li>
+                        <li><strong>Mobile Apps (iOS & Android):</strong> Native and hybrid experiences with React Native and Flutter.</li>
+                        <li><strong>Legacy Modernization:</strong> Updating legacy systems to modern technologies without data loss.</li>
+                        <li><strong>APIs & Integrations:</strong> Connecting CRMs, ERPs and payment systems into unified ecosystems.</li>
+                    </ul>
+                </div>
+                <div class="modal-cta"><a href="#contact" class="btn btn-primary btn-sm" data-i18n="modal-dev-cta" onclick="closeModal('modal-dev')">Start Project</a></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cloud / Escalabilidad modal -->
+    <div class="modal" id="modal-cloud" role="dialog" aria-modal="true" aria-labelledby="modal-cloud-title">
+        <div class="modal-backdrop" aria-hidden="true"></div>
+        <div class="modal-panel" tabindex="-1">
+            <button class="modal-close" aria-label="Close">✕</button>
+            <div class="modal-header">
+                <img src="images/cloud-section.png" alt="Cloud Icon" class="modal-icon">
+                <h2 id="modal-cloud-title">Cloud Scalability</h2>
+            </div>
+            <div class="modal-body">
+                <p class="modal-intro">We design scalable, resilient and cost-optimized cloud architectures to handle growth and traffic spikes without downtime.</p>
+                <ul class="modal-list">
+                    <li><strong>Scalable Architecture:</strong> Microservices, queues and autoscaling patterns.</li>
+                    <li><strong>Containerization & Orchestration:</strong> Docker, Kubernetes and CI/CD.</li>
+                    <li><strong>Cost Optimization:</strong> Right-sizing, spot instances and savings policies.</li>
+                    <li><strong>Resilience & Observability:</strong> Monitoring, centralized logs and disaster recovery.</li>
+                    <li><strong>Migration & Multi-cloud:</strong> Migration strategies with minimal downtime and hybrid/multi-cloud support.</li>
+                </ul>
+                <div class="modal-cta"><a href="#contact" class="btn btn-primary btn-sm" onclick="closeModal('modal-cloud')">Request an assessment</a></div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
